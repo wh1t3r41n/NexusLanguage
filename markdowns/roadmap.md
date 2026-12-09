@@ -25,4 +25,12 @@
 - Adding normal docs []
 - Adding full static lib SDK(Standard Development Kit) []
 - Adding example 'n' tests []
+# v.0.2.0 (stable) [] - planed on 2-3 sector 2027 year!
+- Adding special docs repo [] - not current
+- Fixing all fix-line []
+- Refactoring ROP [] - Current
+- Refactoring base 'n' advanced SDK [] - current
+- Fixing bugs compilator []
+- Adding many-many examples []
+# v.0.2.1 -> v.0.2.5 [] - not current on date 2026-2027! Not planned!
 # other in next update
