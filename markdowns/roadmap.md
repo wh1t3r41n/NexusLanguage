@@ -1,36 +1,43 @@
-# v.0.1.0-pr1 -> v.0.1.0-pr3 (not init in GIT) [X]
-- Starting create compiler Nexus Lang! [X]
-- Creating base syntax! [X]
-- Testing compiling! [X]
-# v.0.1.1-pr1 [X]
-- Adding NXP(system package's) [X]
-- Adding NXVM [X]
-- Adding POP [X]
-- Fixing critical bugs [X]
-- Fix compile project [-]
-# v.0.1.2-pr1 [ ]
-- Fixing compile project []
-- Adding ROP []
-- Delete NXVM []
-- Renaming NXP -> Forge 'n' recoding []
-- Create Anvil(system building) []
-# v.0.1.2 (stable) []
-- Adding comptime []
-- Adding const struct 'n' const interface -> not mutable []
-- Adding base Installer []
-- Adding linux platform in compilator []
-- Adding macos platform in compilator []
-- Adding win32 platform instead of win10(default platform) in compilator []
-- Fixing full compiler bugs(from critical to safe) []
-- Adding normal docs []
-- Adding full static lib SDK(Standard Development Kit) []
-- Adding example 'n' tests []
-# v.0.2.0 (stable) [] - planed on 2-3 sector 2027 year!
-- Adding special docs repo [] - not current
-- Fixing all fix-line []
-- Refactoring ROP [] - Current
-- Refactoring base 'n' advanced SDK [] - current
-- Fixing bugs compilator []
-- Adding many-many examples []
-# v.0.2.1 -> v.0.2.5 [] - not current on date 2026-2027! Not planned!
-# other in next update
+# NexusLanguage Roadmap
+
+## v0.1.0-pr1 → v0.1.0-pr3 (Pre-Git)
+- [x] Start creating the NexusLang compiler
+- [x] Design base syntax
+- [x] Test initial compilation
+
+## v0.1.1-pr1
+- [x] Add NXP (package system)
+- [x] Add NXVM
+- [x] Add POP
+- [x] Fix critical bugs
+- [ ] ~~Fix project compilation~~ *(moved to v0.1.2-pr1)*
+
+## v0.1.2-pr1 (In Progress)
+- [ ] Fix project compilation
+- [ ] Add ROP
+- [ ] Remove NXVM
+- [ ] Rename NXP to **Forge** and rewrite it
+- [ ] Create **Anvil** (build system)
+
+## v0.1.2 (Stable)
+- [ ] Add `comptime` support
+- [ ] Add immutable `const struct` and `const interface`
+- [ ] Add basic installer
+- [ ] Add Linux platform support to the compiler
+- [ ] Add macOS platform support to the compiler
+- [ ] Switch default Windows target from Win10 to Win32
+- [ ] Fix all remaining compiler bugs (critical to minor)
+- [ ] Write proper documentation
+- [ ] Add full static library SDK (Standard Development Kit)
+- [ ] Add examples and test suite
+
+## v0.2.0 (Stable) — Planned for Q2–Q3 2027
+- [ ] Refactor ROP *(High Priority)*
+- [ ] Refactor base and advanced SDK *(High Priority)*
+- [ ] Fix remaining `FIXME` lines across the codebase
+- [ ] Fix compiler bugs
+- [ ] Add extensive code examples
+- [ ] Create a dedicated documentation repository *(Low Priority)*
+
+## v0.2.1 → v0.2.5
+*Not currently scheduled for 2026–2027. Details will be announced in future updates.*
